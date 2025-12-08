@@ -14,8 +14,8 @@ class MainDrawer extends StatelessWidget {
             currentAccountPicture: CircleAvatar(
               child: Icon(Icons.person, size: 36),
             ),
-            accountName: Text('Osama Saeed'),
-            accountEmail: Text('engosamahsaeed@gmail.com'),
+            accountName: Text('حسام القرمطي'),
+            accountEmail: Text('hosamwaheeb103@gmail.com'),
             decoration: BoxDecoration(color: Colors.indigo),
           ),
           ListTile(

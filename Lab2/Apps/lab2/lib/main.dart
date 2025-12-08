@@ -14,7 +14,6 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: 'مشروع المحاضرة الثانية',
       debugShowCheckedModeBanner: false,
-      // إجبار الاتجاه للعربية (RTL)
       home: const Directionality(
         textDirection: TextDirection.rtl,
         child: HomeShell(),
