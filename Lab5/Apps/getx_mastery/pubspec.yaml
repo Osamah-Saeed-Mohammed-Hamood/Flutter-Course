@@ -1,0 +1,29 @@
+name: getx_mastery
+description: A clean demo app that applies GetX concepts (MVC, state, DI, routing, UI tools).
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.6.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: 0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+
+# App icon generator (run: flutter pub run flutter_launcher_icons:main)
+flutter_launcher_icons:
+  android: "icon_launcher"
+  ios: true
+  image_path: "assets/app_icon.png"

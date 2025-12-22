@@ -1,0 +1,33 @@
+name: getx_mvc_demo
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # [cite_start]مكتبة GetX [cite: 7]
+  get: ^4.6.6
+  # مكتبة أيقونات iOS
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  # [cite_start]مكتبة توليد الأيقونات [cite: 257]
+  flutter_launcher_icons: ^0.13.1
+  # مكتبة التحقق من جودة الكود
+  flutter_lints: ^5.0.0
+
+# [cite_start]إعدادات توليد الأيقونة [cite: 265]
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/app_icon.png"
+
+flutter:
+  uses-material-design: true
